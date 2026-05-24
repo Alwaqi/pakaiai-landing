@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>50 Prompt AI Terbaik – Gratis | pakaiAI</title>
+  <meta name="description" content="Download gratis 50 prompt AI siap pakai untuk profesional Indonesia. Hemat waktu, kerja lebih cepat dengan AI." />
+  <meta property="og:title" content="50 Prompt AI Terbaik untuk Profesional Indonesia" />
+  <meta property="og:description" content="Copy-paste prompts untuk email, konten, produktivitas, meeting, karir & lainnya. 100% gratis." />
+  <meta property="og:image" content="/assets/cover.png" />
+  <link rel="icon" href="/assets/icon.png" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --indigo:  #4F46E5;
+      --violet:  #8B5CF6;
+      --pink:    #EC4899;
+      --navy:    #1A1A2E;
+      --navy2:   #0F0F1A;
+      --white:   #FFFFFF;
+      --gray:    #9CA3AF;
+      --light:   #F5F3FF;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif;
+      background: var(--navy2);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 32px;
+      background: rgba(15,15,26,0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    nav img { height: 36px; }
+    .nav-cta {
+      background: linear-gradient(135deg, var(--indigo), var(--violet));
+      color: white; font-weight: 700; font-size: 14px;
+      padding: 10px 22px; border-radius: 999px; text-decoration: none;
+      transition: opacity .2s;
+    }
+    .nav-cta:hover { opacity: .85; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center;
+      padding: 100px 24px 60px;
+      position: relative;
+      background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(79,70,229,.35) 0%, transparent 70%),
+                  radial-gradient(ellipse 60% 50% at 80% 100%, rgba(236,72,153,.18) 0%, transparent 60%),
+                  var(--navy2);
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='30' cy='30' r='1' fill='rgba(255,255,255,0.04)'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(79,70,229,.2);
+      border: 1px solid rgba(79,70,229,.5);
+      padding: 6px 18px; border-radius: 999px;
+      font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+      color: #a5b4fc;
+      margin-bottom: 28px;
+    }
+    .badge-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--pink); animation: pulse 2s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.5;transform:scale(1.4)} }
+
+    .hero h1 {
+      font-size: clamp(42px, 8vw, 84px);
+      font-weight: 900;
+      line-height: 1.0;
+      letter-spacing: -2px;
+      margin-bottom: 20px;
+      background: linear-gradient(135deg, #fff 0%, #c4b5fd 50%, var(--pink) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-sub {
+      font-size: clamp(18px, 3vw, 24px);
+      font-weight: 400; color: rgba(255,255,255,.75);
+      max-width: 560px; margin: 0 auto 12px;
+    }
+    .hero-sub strong { color: white; font-weight: 700; }
+
+    .hero-tagline {
+      font-size: 16px; color: rgba(255,255,255,.55);
+      max-width: 480px; margin: 0 auto 40px;
+    }
+
+    .cta-group { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: linear-gradient(135deg, var(--indigo) 0%, var(--pink) 100%);
+      color: white; font-weight: 800; font-size: 17px;
+      padding: 18px 42px; border-radius: 999px; text-decoration: none;
+      box-shadow: 0 8px 32px rgba(79,70,229,.45);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(79,70,229,.6); }
+    .btn-primary svg { width: 20px; height: 20px; }
+
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.15);
+      color: rgba(255,255,255,.85); font-weight: 600; font-size: 15px;
+      padding: 18px 32px; border-radius: 999px; text-decoration: none;
+      transition: background .2s;
+    }
+    .btn-secondary:hover { background: rgba(255,255,255,.13); }
+
+    .hero-stats {
+      display: flex; gap: 40px; justify-content: center; flex-wrap: wrap;
+      margin-top: 64px;
+      padding-top: 40px;
+      border-top: 1px solid rgba(255,255,255,.08);
+    }
+    .stat strong { display: block; font-size: 36px; font-weight: 900; color: white; line-height: 1; }
+    .stat span { font-size: 12px; text-transform: uppercase; letter-spacing: 2px; color: var(--gray); margin-top: 6px; display: block; }
+
+    /* ── COVER PREVIEW ── */
+    .preview-section {
+      padding: 80px 24px;
+      text-align: center;
+      background: linear-gradient(180deg, var(--navy2) 0%, rgba(26,26,46,.5) 100%);
+    }
+    .preview-img {
+      max-width: 700px; width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 24px 80px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.06);
+      transition: transform .3s;
+    }
+    .preview-img:hover { transform: scale(1.01); }
+
+    /* ── WHAT'S INSIDE ── */
+    .section {
+      padding: 80px 24px;
+      max-width: 960px; margin: 0 auto;
+    }
+    .section-label {
+      text-align: center;
+      font-size: 12px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase;
+      color: var(--violet); margin-bottom: 14px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: clamp(28px, 5vw, 44px); font-weight: 900; line-height: 1.1;
+      margin-bottom: 12px;
+    }
+    .section-sub {
+      text-align: center; color: rgba(255,255,255,.6);
+      font-size: 17px; max-width: 520px; margin: 0 auto 56px;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .cat-card {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 16px;
+      padding: 24px;
+      transition: border-color .2s, background .2s;
+    }
+    .cat-card:hover { border-color: rgba(139,92,246,.4); background: rgba(139,92,246,.07); }
+    .cat-icon {
+      width: 48px; height: 48px; border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; margin-bottom: 14px;
+    }
+    .cat-card h3 { font-size: 16px; font-weight: 800; margin-bottom: 6px; }
+    .cat-card p { font-size: 14px; color: rgba(255,255,255,.55); }
+    .cat-count {
+      display: inline-block; margin-top: 12px;
+      font-size: 12px; font-weight: 700; letter-spacing: 1px;
+      color: var(--violet);
+      background: rgba(139,92,246,.15); border-radius: 999px;
+      padding: 3px 12px;
+    }
+
+    /* ── WHO IS IT FOR ── */
+    .for-section {
+      padding: 80px 24px;
+      background: rgba(79,70,229,.05);
+      border-top: 1px solid rgba(255,255,255,.04);
+      border-bottom: 1px solid rgba(255,255,255,.04);
+    }
+    .for-list {
+      max-width: 640px; margin: 0 auto;
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .for-item {
+      display: flex; align-items: flex-start; gap: 14px;
+      background: rgba(255,255,255,.04); border-radius: 12px;
+      padding: 16px 20px;
+    }
+    .for-check {
+      width: 24px; height: 24px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--indigo), var(--violet));
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; font-size: 13px; margin-top: 1px;
+    }
+    .for-item p { font-size: 15px; color: rgba(255,255,255,.85); }
+    .for-item strong { color: white; }
+
+    /* ── SAMPLE PROMPT ── */
+    .sample-section { padding: 80px 24px; max-width: 760px; margin: 0 auto; }
+    .prompt-preview {
+      background: linear-gradient(135deg, rgba(245,243,255,.06) 0%, rgba(252,231,243,.04) 100%);
+      border: 1px solid rgba(139,92,246,.3);
+      border-left: 4px solid var(--violet);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 16px;
+    }
+    .prompt-label { font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--violet); margin-bottom: 10px; }
+    .prompt-preview pre {
+      font-family: 'Menlo', 'Monaco', monospace;
+      font-size: 14px; line-height: 1.65;
+      color: rgba(255,255,255,.85);
+      white-space: pre-wrap; word-wrap: break-word;
+    }
+    .prompt-blur {
+      position: relative; overflow: hidden; border-radius: 12px;
+    }
+    .prompt-blur::after {
+      content: 'Download untuk lihat semua 50 prompts →';
+      position: absolute; bottom: 0; left: 0; right: 0;
+      background: linear-gradient(transparent, rgba(15,15,26,.95) 50%);
+      padding: 60px 20px 24px;
+      text-align: center; font-weight: 700; font-size: 14px;
+      color: var(--violet);
+    }
+
+    /* ── FINAL CTA ── */
+    .final-cta {
+      padding: 100px 24px;
+      text-align: center;
+      background: radial-gradient(ellipse 70% 50% at 50% 50%, rgba(79,70,229,.25) 0%, transparent 70%);
+    }
+    .final-cta h2 {
+      font-size: clamp(32px, 6vw, 60px);
+      font-weight: 900; line-height: 1.05; margin-bottom: 16px;
+    }
+    .final-cta p { font-size: 18px; color: rgba(255,255,255,.65); margin-bottom: 40px; }
+    .free-badge {
+      display: inline-block;
+      font-size: 14px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase;
+      color: var(--pink);
+      background: rgba(236,72,153,.12); border: 1px solid rgba(236,72,153,.3);
+      padding: 6px 18px; border-radius: 999px; margin-bottom: 20px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center; padding: 32px 24px;
+      border-top: 1px solid rgba(255,255,255,.06);
+      color: rgba(255,255,255,.3); font-size: 13px;
+    }
+    footer a { color: rgba(255,255,255,.4); text-decoration: none; }
+    footer a:hover { color: rgba(255,255,255,.7); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      nav { padding: 14px 20px; }
+      .hero-stats { gap: 24px; }
+      .stat strong { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <img src="/assets/logo.png" alt="pakaiAI" />
+  <a href="#download" class="nav-cta">Download Gratis</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="badge">
+    <span class="badge-dot"></span>
+    100% Gratis · No Credit Card
+  </div>
+
+  <h1>50 Prompt AI<br/>Terbaik</h1>
+  <p class="hero-sub">Untuk <strong>Profesional Indonesia</strong> yang mau kerja lebih cepat dengan AI</p>
+  <p class="hero-tagline">Copy-paste langsung. Tidak perlu jago prompt engineering. Langsung kerja.</p>
+
+  <div class="cta-group" id="download">
+    <a href="https://platformbelajar.myr.id/catalog/50-prompt-ai-terbaik-untuk-profesional-indonesia" class="btn-primary" target="_blank" rel="noopener">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+      </svg>
+      Download Gratis Sekarang
+    </a>
+    <a href="https://instagram.com/pakai_ai2026" class="btn-secondary" target="_blank" rel="noopener">
+      @pakai_ai2026
+    </a>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat"><strong>50</strong><span>Prompts</span></div>
+    <div class="stat"><strong>7</strong><span>Kategori</span></div>
+    <div class="stat"><strong>26</strong><span>Halaman</span></div>
+    <div class="stat"><strong>100%</strong><span>Siap Pakai</span></div>
+  </div>
+</section>
+
+<!-- COVER PREVIEW -->
+<section class="preview-section">
+  <img src="/assets/cover.png" alt="50 Prompt AI Terbaik cover" class="preview-img" />
+</section>
+
+<!-- WHAT'S INSIDE -->
+<section class="section">
+  <p class="section-label">Isi Panduan</p>
+  <h2 class="section-title">7 Kategori, 1 Tujuan:<br/>Kerja Lebih Cepat</h2>
+  <p class="section-sub">Semua prompt sudah diuji dan siap di-copy. Tinggal ganti bagian yang relevan.</p>
+
+  <div class="categories">
+    <div class="cat-card">
+      <div class="cat-icon" style="background:rgba(79,70,229,.2);">✉️</div>
+      <h3>Email Profesional</h3>
+      <p>Draft email klien, follow-up, negosiasi, dan complaint dalam hitungan detik.</p>
+      <span class="cat-count">8 prompts</span>
+    </div>
+    <div class="cat-card">
+      <div class="cat-icon" style="background:rgba(236,72,153,.2);">📱</div>
+      <h3>Konten & Media Sosial</h3>
+      <p>Caption IG, thread Twitter, script video, dan ide konten minggu ini.</p>
+      <span class="cat-count">8 prompts</span>
+    </div>
+    <div class="cat-card">
+      <div class="cat-icon" style="background:rgba(139,92,246,.2);">⚡</div>
+      <h3>Produktivitas Harian</h3>
+      <p>Rangkum artikel panjang, buat to-do list, dan analisis dokumen kompleks.</p>
+      <span class="cat-count">8 prompts</span>
+    </div>
+    <div class="cat-card">
+      <div class="cat-icon" style="background:rgba(16,185,129,.2);">🎙️</div>
+      <h3>Meeting & Presentasi</h3>
+      <p>Buat agenda, action items, deck presentasi, dan minute of meeting otomatis.</p>
+      <span class="cat-count">7 prompts</span>
+    </div>
+    <div class="cat-card">
+      <div class="cat-icon" style="background:rgba(245,158,11,.2);">📈</div>
+      <h3>Karir & Pengembangan Diri</h3>
+      <p>CV, cover letter, persiapan interview, dan negosiasi gaji.</p>
+      <span class="cat-count">7 prompts</span>
+    </div>
+    <div class="cat-card">
+      <div class="cat-icon" style="background:rgba(239,68,68,.2);">💡</div>
+      <h3>Riset & Analisis</h3>
+      <p>Analisis kompetitor, riset pasar, dan brainstorming ide bisnis.</p>
+      <span class="cat-count">6 prompts</span>
+    </div>
+    <div class="cat-card">
+      <div class="cat-icon" style="background:rgba(6,182,212,.2);">🎁</div>
+      <h3>Bonus: Prompt Lanjutan</h3>
+      <p>Teknik advanced untuk output yang lebih presisi dan powerful.</p>
+      <span class="cat-count">6 prompts</span>
+    </div>
+  </div>
+</section>
+
+<!-- FOR WHO -->
+<section class="for-section">
+  <div style="max-width:960px;margin:0 auto;text-align:center;">
+    <p class="section-label">Untuk Siapa?</p>
+    <h2 class="section-title" style="margin-bottom:40px;">Cocok Kalau Kamu…</h2>
+  </div>
+  <div class="for-list">
+    <div class="for-item">
+      <div class="for-check">✓</div>
+      <p>Profesional yang ingin <strong>hemat 2–3 jam kerja per hari</strong> dengan bantuan AI</p>
+    </div>
+    <div class="for-item">
+      <div class="for-check">✓</div>
+      <p>Content creator atau marketer yang butuh <strong>ide konten tidak pernah habis</strong></p>
+    </div>
+    <div class="for-item">
+      <div class="for-check">✓</div>
+      <p>Karyawan yang sering nulis email dan laporan — ingin hasil <strong>lebih cepat, lebih rapi</strong></p>
+    </div>
+    <div class="for-item">
+      <div class="for-check">✓</div>
+      <p>Fresh grad yang ingin <strong>standout di job market</strong> dengan skill AI</p>
+    </div>
+    <div class="for-item">
+      <div class="for-check">✓</div>
+      <p>Siapapun yang sudah punya ChatGPT/Claude tapi <strong>tidak tahu mau nulis apa</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- SAMPLE PROMPT -->
+<section class="sample-section">
+  <p class="section-label" style="text-align:center;">Preview</p>
+  <h2 class="section-title" style="text-align:center;margin-bottom:36px;">Contoh Isi Panduan</h2>
+
+  <div class="prompt-preview">
+    <p class="prompt-label">Email Profesional · Prompt #3</p>
+    <pre>Kamu adalah asisten profesional. Tulis email follow-up kepada [nama klien] dari [nama perusahaan] terkait proposal yang dikirim [X] hari lalu. Tone: profesional tapi hangat. Ingatkan poin utama proposal, tanyakan feedback, dan buka peluang untuk meeting singkat 30 menit. Maksimal 150 kata.</pre>
+  </div>
+
+  <div class="prompt-blur">
+    <div class="prompt-preview" style="opacity:.6;">
+      <p class="prompt-label">Produktivitas · Prompt #18</p>
+      <pre>Rangkum artikel atau dokumen berikut menjadi 5 bullet point utama dalam Bahasa Indonesia. Fokus pada: insight yang actionable, data penting, dan rekomendasi. Format: poin bernomor, maks 2 kalimat per poin...</pre>
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:36px;">
+    <a href="https://platformbelajar.myr.id/catalog/50-prompt-ai-terbaik-untuk-profesional-indonesia" class="btn-primary" target="_blank" rel="noopener">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" style="width:20px;height:20px;">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+      </svg>
+      Download Semua 50 Prompts — Gratis
+    </a>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="free-badge">Gratis Selamanya</div>
+  <h2>Mulai Kerja Lebih<br/>Cerdas Hari Ini</h2>
+  <p>Download sekarang. Langsung bisa dipakai dalam 5 menit.</p>
+  <a href="https://platformbelajar.myr.id/catalog/50-prompt-ai-terbaik-untuk-profesional-indonesia" class="btn-primary" style="font-size:18px;padding:20px 50px;" target="_blank" rel="noopener">
+    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" style="width:22px;height:22px;">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+    </svg>
+    Download Gratis Sekarang
+  </a>
+  <p style="margin-top:20px;font-size:14px;color:rgba(255,255,255,.35);">Tidak perlu kartu kredit · Langsung download</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p style="margin-bottom:8px;">
+    <a href="https://instagram.com/pakai_ai2026" target="_blank">@pakai_ai2026</a>
+    &nbsp;·&nbsp; AI & Produktivitas untuk Indonesia
+  </p>
+  <p>© 2026 pakaiAI · Made with ❤️ in Indonesia</p>
+</footer>
+
+</body>
+</html>

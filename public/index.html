@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>pakaiAI — AI & Produktivitas untuk Indonesia</title>
+  <meta name="description" content="Tools, prompt pack, dan panduan AI untuk profesional Indonesia. Kerja lebih cepat dengan AI." />
+  <meta property="og:title" content="pakaiAI — AI & Produktivitas untuk Indonesia" />
+  <meta property="og:image" content="/assets/icon.png" />
+  <link rel="icon" href="/assets/icon.png" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --indigo: #4F46E5;
+      --violet: #8B5CF6;
+      --pink:   #EC4899;
+      --navy:   #1A1A2E;
+      --navy2:  #0F0F1A;
+      --gray:   #9CA3AF;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif;
+      background: var(--navy2);
+      color: white;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 32px;
+      background: rgba(15,15,26,0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    nav img { height: 36px; }
+    .nav-links { display: flex; align-items: center; gap: 28px; }
+    .nav-links a {
+      color: rgba(255,255,255,.65); font-size: 14px; font-weight: 500;
+      text-decoration: none; transition: color .2s;
+    }
+    .nav-links a:hover { color: white; }
+    .nav-ig {
+      display: flex; align-items: center; gap: 8px;
+      background: linear-gradient(135deg, var(--indigo), var(--violet));
+      color: white; font-weight: 700; font-size: 14px;
+      padding: 9px 20px; border-radius: 999px; text-decoration: none;
+      transition: opacity .2s;
+    }
+    .nav-ig:hover { opacity: .85; }
+
+    /* HERO */
+    .hero {
+      padding: 140px 24px 80px;
+      text-align: center;
+      background: radial-gradient(ellipse 70% 50% at 50% 0%, rgba(79,70,229,.3) 0%, transparent 65%);
+    }
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 12px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase;
+      color: var(--violet); margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 64px);
+      font-weight: 900; line-height: 1.05; letter-spacing: -1.5px;
+      margin-bottom: 18px;
+    }
+    .hero h1 span {
+      background: linear-gradient(135deg, #a5b4fc 0%, var(--pink) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-sub {
+      font-size: 18px; color: rgba(255,255,255,.6);
+      max-width: 480px; margin: 0 auto 48px;
+    }
+
+    /* PRODUCTS GRID */
+    .products-section {
+      max-width: 1040px; margin: 0 auto;
+      padding: 0 24px 100px;
+    }
+    .section-label {
+      font-size: 12px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase;
+      color: var(--violet); margin-bottom: 32px; text-align: center;
+    }
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    /* PRODUCT CARD */
+    .product-card {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 20px;
+      overflow: hidden;
+      text-decoration: none; color: inherit;
+      transition: border-color .25s, transform .25s, box-shadow .25s;
+      display: flex; flex-direction: column;
+    }
+    .product-card:hover {
+      border-color: rgba(139,92,246,.5);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 48px rgba(79,70,229,.2);
+    }
+    .card-cover {
+      width: 100%; aspect-ratio: 16/9;
+      object-fit: cover;
+      display: block;
+    }
+    .card-cover-placeholder {
+      width: 100%; aspect-ratio: 16/9;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--indigo) 50%, var(--violet) 100%);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 48px;
+    }
+    .card-body { padding: 24px; flex: 1; display: flex; flex-direction: column; }
+    .card-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+    .tag {
+      font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+      padding: 4px 10px; border-radius: 999px;
+    }
+    .tag-free { background: rgba(16,185,129,.15); color: #34d399; border: 1px solid rgba(16,185,129,.3); }
+    .tag-soon { background: rgba(245,158,11,.12); color: #fbbf24; border: 1px solid rgba(245,158,11,.3); }
+    .tag-paid { background: rgba(236,72,153,.12); color: #f472b6; border: 1px solid rgba(236,72,153,.3); }
+    .tag-type { background: rgba(139,92,246,.15); color: #a78bfa; border: 1px solid rgba(139,92,246,.25); }
+
+    .card-title { font-size: 20px; font-weight: 800; line-height: 1.2; margin-bottom: 8px; }
+    .card-desc { font-size: 14px; color: rgba(255,255,255,.55); line-height: 1.6; flex: 1; margin-bottom: 20px; }
+
+    .card-footer {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255,255,255,.06);
+    }
+    .card-price { font-size: 22px; font-weight: 900; }
+    .card-price .original { font-size: 14px; color: var(--gray); text-decoration: line-through; margin-right: 6px; font-weight: 400; }
+    .card-cta {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 13px; font-weight: 700;
+      padding: 9px 18px; border-radius: 999px;
+      transition: opacity .2s;
+    }
+    .card-cta:hover { opacity: .85; }
+    .cta-active { background: linear-gradient(135deg, var(--indigo), var(--pink)); color: white; }
+    .cta-soon { background: rgba(255,255,255,.07); color: rgba(255,255,255,.4); cursor: default; }
+    .cta-soon:hover { opacity: 1; }
+
+    /* COMING SOON OVERLAY */
+    .card-soon { position: relative; }
+    .card-soon .card-cover-placeholder { opacity: .5; }
+    .soon-overlay {
+      position: absolute; top: 16px; right: 16px;
+      background: rgba(245,158,11,.9);
+      color: #1a1a2e; font-size: 11px; font-weight: 900;
+      letter-spacing: 1.5px; text-transform: uppercase;
+      padding: 5px 12px; border-radius: 999px;
+    }
+
+    /* IG STRIP */
+    .ig-strip {
+      border-top: 1px solid rgba(255,255,255,.06);
+      padding: 60px 24px;
+      text-align: center;
+      background: radial-gradient(ellipse 60% 40% at 50% 100%, rgba(236,72,153,.1) 0%, transparent 70%);
+    }
+    .ig-strip p { color: rgba(255,255,255,.55); font-size: 16px; margin-bottom: 20px; }
+    .ig-btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+      color: white; font-weight: 800; font-size: 15px;
+      padding: 14px 32px; border-radius: 999px; text-decoration: none;
+      box-shadow: 0 8px 24px rgba(131,58,180,.3);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .ig-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(131,58,180,.4); }
+    .ig-icon { width: 20px; height: 20px; }
+
+    /* FOOTER */
+    footer {
+      text-align: center; padding: 28px 24px;
+      border-top: 1px solid rgba(255,255,255,.05);
+      color: rgba(255,255,255,.25); font-size: 13px;
+    }
+    footer a { color: rgba(255,255,255,.35); text-decoration: none; }
+    footer a:hover { color: rgba(255,255,255,.6); }
+
+    @media (max-width: 600px) {
+      nav { padding: 14px 20px; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <img src="/assets/logo.png" alt="pakaiAI" />
+  <div class="nav-links">
+    <a href="#produk">Produk</a>
+    <a href="https://instagram.com/pakai_ai2026" target="_blank">Instagram</a>
+  </div>
+  <a href="https://instagram.com/pakai_ai2026" class="nav-ig" target="_blank" rel="noopener">
+    @pakai_ai2026
+  </a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="hero-eyebrow">pakaiAI</p>
+  <h1>AI & Produktivitas<br/>untuk <span>Indonesia</span></h1>
+  <p class="hero-sub">Prompt pack, panduan, dan tools AI siap pakai — dirancang khusus untuk profesional Indonesia.</p>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="produk">
+  <p class="section-label">Semua Produk</p>
+  <div class="products-grid">
+
+    <!-- PRODUK 1: Lead Magnet (Live) -->
+    <a href="/50-prompt-ai/" class="product-card">
+      <img src="/assets/cover.png" alt="50 Prompt AI Terbaik" class="card-cover" />
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag tag-free">Gratis</span>
+          <span class="tag tag-type">Prompt Pack</span>
+        </div>
+        <h2 class="card-title">50 Prompt AI Terbaik untuk Profesional</h2>
+        <p class="card-desc">Copy-paste prompts siap pakai untuk email, konten, produktivitas, meeting, karir & lainnya. 26 halaman, 7 kategori.</p>
+        <div class="card-footer">
+          <div class="card-price">Rp 0</div>
+          <span class="card-cta cta-active">Download Gratis →</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- PRODUK 2: Coming Soon -->
+    <div class="product-card card-soon" style="cursor:default;">
+      <div class="card-cover-placeholder">⚡</div>
+      <div class="soon-overlay">Coming Soon</div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag tag-soon">Segera</span>
+          <span class="tag tag-type">Prompt Pack</span>
+        </div>
+        <h2 class="card-title">200+ Premium Prompt Pack</h2>
+        <p class="card-desc">Prompt lanjutan dengan workflow integration. Lebih advanced, lebih powerful untuk hasil kerja yang lebih profesional.</p>
+        <div class="card-footer">
+          <div class="card-price"><span class="original">Rp 149k</span>Rp 99k</div>
+          <span class="card-cta cta-soon">Coming Soon</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUK 3: Coming Soon -->
+    <div class="product-card card-soon" style="cursor:default;">
+      <div class="card-cover-placeholder">🎓</div>
+      <div class="soon-overlay">Coming Soon</div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag tag-soon">Segera</span>
+          <span class="tag tag-type">Mini Course</span>
+        </div>
+        <h2 class="card-title">AI untuk Karir: Dari Nol ke Produktif</h2>
+        <p class="card-desc">Video course singkat + workbook. Belajar pakai AI untuk kerja lebih cepat dalam 7 hari.</p>
+        <div class="card-footer">
+          <div class="card-price">Rp 199k</div>
+          <span class="card-cta cta-soon">Coming Soon</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- IG STRIP -->
+<section class="ig-strip">
+  <p>Tips AI & prompt baru setiap hari di Instagram</p>
+  <a href="https://instagram.com/pakai_ai2026" class="ig-btn" target="_blank" rel="noopener">
+    <svg class="ig-icon" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+    </svg>
+    Follow @pakai_ai2026
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p style="margin-bottom:6px;">
+    <a href="https://instagram.com/pakai_ai2026" target="_blank">@pakai_ai2026</a>
+    &nbsp;·&nbsp; AI & Produktivitas untuk Indonesia
+  </p>
+  <p>© 2026 pakaiAI · Made with ❤️ in Indonesia</p>
+</footer>
+
+</body>
+</html>
